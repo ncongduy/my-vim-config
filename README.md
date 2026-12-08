@@ -109,6 +109,12 @@ gr
 ```bash
 # session => window => pane
 
+# move pane backward
+Ctrl+b + {
+
+# move pane forward
+Ctrl+b + }
+
 # split horizontal
 ctrl-b _ (default: ctrl-b ")
 
